@@ -1,0 +1,83 @@
+*{
+    margin: 0%;
+    
+}
+
+
+.Herosection {
+  position: relative;
+  width: 100vw;        /* Full viewport width */
+  height: 100vh;       /* Full viewport height */
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.Herosection img {
+    margin-top: 0.5cm;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* Cover entire container without distortion */
+  display: block;
+}
+
+
+.Herosection h1{
+    position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgb(13, 13, 13);
+  font-size: 2.5rem;
+  font-weight: bold;
+text-shadow: #090909;
+  text-align: center;
+}
+.Herosection p{
+    position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgb(11, 11, 11);
+  font-size: 2.5rem;
+  font-weight: bold;
+  
+  text-align: center;
+}
+.meals {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  background-color: #fff7f1; /* Light soft background */
+}
+
+.meals img {
+  width: 200px;         /* Fixed width */
+  height: 200px;        /* Fixed height */
+  object-fit: cover;    /* Ensures images don’t stretch */
+  border-radius: 10px;  /* Smooth corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.meals img:hover {
+  transform: scale(1.05); /* Slight zoom on hover */
+}
+
+.meals h1 {
+  position: relative;              /* Use relative unless you absolutely need absolute */
+  color: #090909;                  /* Same as rgb(9, 9, 9) but cleaner */
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+  margin-bottom: 30px;            /* spacing from images */
+  width: 100%;                    /* makes sure it's centered in container */
+}
+
+
+
+
+
